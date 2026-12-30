@@ -1,0 +1,32 @@
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:Arial,sans-serif;background:#fff7f7;color:#222}nav{background:#a71919;color:#fff;padding:20px 5%;display:flex;justify-content:space-between;align-items:center}nav a{color:white;text-decoration:none;margin-left:20px}header{text-align:center;padding:50px 20px;background:white}header h1{font-size:38px;color:#a71919;margin-bottom:10px}.container{padding:30px 5%}.judul{text-align:center;margin-bottom:25px}.kartu-sila{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}.kartu{background:white;padding:25px 10px;text-align:center;border-radius:12px;cursor:pointer;box-shadow:0 3px 10px #ddd;border:2px solid transparent;transition:.2s}.kartu:hover{transform:translateY(-4px);border-color:#a71919}.kartu.aktif{background:#a71919;color:white}.ikon{font-size:38px;margin-bottom:12px}.detail{margin-top:30px;background:white;padding:30px;border-radius:15px;border:1px solid #ddd;display:flex;gap:25px;align-items:center}.detail-ikon{font-size:90px;background:#ffe5e5;padding:30px;border-radius:50%}.detail-isi{flex:1}.detail-isi h2{color:#a71919;margin-bottom:18px}.detail-isi h3{color:#a71919;margin-top:15px;margin-bottom:5px}.detail-isi p{line-height:1.6}.tombol{background:#a71919;color:white;border:0;padding:12px 20px;border-radius:8px;cursor:pointer;margin-top:20px}footer{margin-top:35px;background:#a71919;color:white;text-align:center;padding:22px}@media(max-width:800px){.kartu-sila{grid-template-columns:repeat(2,1fr)}.detail{flex-direction:column;text-align:center}nav{flex-direction:column;gap:15px}nav a{margin:5px}header h1{font-size:30px}}
+.quiz{margin:35px auto;background:white;padding:30px;border-radius:15px;border:1px solid #ddd;max-width:850px}
+.quiz-intro{text-align:center;margin:-10px 0 25px;color:#555}
+.quiz-progress{color:#a71919;font-weight:bold;margin-bottom:15px}
+#quizQuestion{font-size:21px;margin-bottom:20px}
+.quiz-option{display:block;width:100%;text-align:left;background:#fff7f7;border:1px solid #ddd;padding:14px 16px;margin:10px 0;border-radius:9px;cursor:pointer;font-size:16px}
+.quiz-option:hover:not(:disabled){border-color:#a71919;background:#ffeaea}
+.quiz-option:disabled{cursor:default}
+.quiz-option.benar{background:#e3f5e7;border-color:#269447;color:#175d2b}
+.quiz-option.salah{background:#ffe4e4;border-color:#c92a2a;color:#8b1717}
+#quizFeedback{line-height:1.6;margin-top:15px;min-height:25px}
+#quizResult{text-align:center;padding:20px}
+@media(max-width:600px){.quiz{padding:20px;margin:25px 3%}#quizQuestion{font-size:18px}.quiz-option{font-size:15px}}
+
+/* Jeda dan tata letak bagian tombol quiz */
+.quiz-link-section{
+  margin-top:55px;
+  padding:25px 20px 35px;
+  text-align:center;
+}
+.quiz-link-section .judul{
+  margin-bottom:18px;
+}
+.quiz-link-section p{
+  line-height:1.6;
+  margin-bottom:18px;
+}
+.quiz-link-section .tombol{
+  display:inline-block;
+  margin-top:5px;
+  text-decoration:none;
+}
